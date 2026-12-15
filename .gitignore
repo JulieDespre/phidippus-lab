@@ -1,0 +1,37 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Laravel
+**/vendor/
+**/storage/logs/*
+**/storage/app/private/
+**/bootstrap/cache/*.php
+**/public/storage
+
+# React / TypeScript
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Python
+**/__pycache__/
+**/.venv/
+**/.pytest_cache/
+**/*.pyc
+
+# Scientific data
+/data/
+/datasets/
+/uploads/
+/models/
+/exports/
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
